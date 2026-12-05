@@ -17,7 +17,7 @@ def main():
     sc = StorageContext.from_defaults(persist_dir="storage")
     index = load_index_from_storage(sc)
     question = " ".join(sys.argv[1:]).strip() or DEFAULT_Q
-    engine = index.as_query_engine()
+    engine = index.as_query_engine(similarity_top_k=15, include_text=True)
     print("Q:", question)
     print()
     print("A:", engine.query(question))
