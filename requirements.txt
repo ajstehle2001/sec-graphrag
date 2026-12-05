@@ -1,0 +1,3 @@
+llama-index-core==0.14.26
+llama-index-llms-anthropic==0.13.1
+fastembed==0.9.1
