@@ -7,7 +7,7 @@ import time
 import httpx
 from bs4 import BeautifulSoup
 
-CAP = 40000  # chars per filing — keeps the graph build small and cheap
+CAP = 120000  # capture Business + Risk Factors
 COMPANIES = {"hershey": "0000047111", "mondelez": "0001103982"}
 
 
